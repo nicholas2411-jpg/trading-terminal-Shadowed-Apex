@@ -20,9 +20,14 @@
 # production
 /build
 
+# caches / tooling
+.turbo
+.swc
+
 # misc
 .DS_Store
 *.pem
+Thumbs.db
 
 # debug
 npm-debug.log*

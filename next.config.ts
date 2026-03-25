@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  // Avoid picking a parent-folder lockfile as the workspace root when running locally.
+  turbopack: {
+    root: process.cwd(),
+  },
 };
 
 export default nextConfig;
